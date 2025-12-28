@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "serverName": "Excalibur-Craft",
+    "implementationName": "Excalibur-Auth",
+    "implementationVersion": "1.0"
+  },
+  "skinDomains": ["excalibur-craft.ru"],
+  "signaturePublickey": ""
+}
